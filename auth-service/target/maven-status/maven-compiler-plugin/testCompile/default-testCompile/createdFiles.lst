@@ -1,0 +1,6 @@
+tn\pedialink\auth\h2\service\AuthH2BackupServiceTest$BackupUser.class
+tn\pedialink\auth\h2\service\AuthH2BackupServiceTest$BackupOtp.class
+tn\pedialink\auth\h2\service\AuthH2BackupServiceTest$DeleteUser.class
+tn\pedialink\auth\h2\repository\H2RepositoriesIntegrationTest.class
+tn\pedialink\auth\h2\service\AuthH2BackupServiceTest.class
+tn\pedialink\auth\h2\service\AuthH2BackupServiceTest$BackupLoginHistory.class
